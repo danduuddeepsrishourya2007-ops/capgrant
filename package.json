@@ -1,0 +1,31 @@
+{
+  "name": "capgrant",
+  "version": "0.1.0",
+  "description": "Scoped, attenuable, expiring delegation tokens for AI agents spawning subagents.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "capgrant": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"try{require('fs').chmodSync('dist/cli.js','755')}catch(e){}\"",
+    "demo": "tsx demo/run-demo.ts",
+    "test": "tsx test/token.test.ts",
+    "cli": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["agents", "delegation", "capability-tokens", "ai-agents", "security", "subagents"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danduuddeepsrishourya2007-ops/capgrant.git"
+  },
+  "homepage": "https://github.com/danduuddeepsrishourya2007-ops/capgrant#readme",
+  "files": ["dist", "README.md", "LICENSE"],
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "tsx": "^4.16.2",
+    "@types/node": "^20.14.10"
+  }
+}

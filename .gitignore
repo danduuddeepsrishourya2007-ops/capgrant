@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# Identity files contain PRIVATE KEYS and token files are per-run test
+# artifacts. Never commit these -- regenerate with `agent-scope identity
+# create` / `agent-scope mint` instead. Explicit allowlist below for the
+# JSON/text files that ARE meant to be tracked.
+*.json
+*.txt
+!package.json
+!package-lock.json
+!tsconfig.json
+.agent-scope-ledger.json
+scratch/
